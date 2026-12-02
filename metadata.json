@@ -1,0 +1,6 @@
+{
+  "name": "GREEN STEPS 2027 — Run For Our Forest",
+  "description": "Charity run and environmental awareness campaign at Gelora Bung Karno, Jakarta on 25 April 2027 supporting Indonesian forest recovery, wildlife protection, and Karhutla prevention.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
